@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Account, fetchAccount } from '../mock/account';
+import { fetchAccount, type Account } from '../../../../shared/account/mock-account';
 
 function won(value: number) {
   return Math.floor(value).toLocaleString('ko-KR') + '원';

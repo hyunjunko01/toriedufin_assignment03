@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Account, fetchAccount } from '../mock/account';
+import { fetchAccount, type Account } from '../../../../shared/account/mock-account';
 
 export default function HoldingsPage() {
   const [account, setAccount] = useState<Account | null>(null);
