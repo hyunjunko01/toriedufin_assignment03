@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f1f3f5;
+  color: #212529;
+  font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+  font-size: 14px;
+}
+.layout { display: flex; min-height: 100vh; }
+.sidebar { width: 200px; background: #1e2530; color: #adb5bd; padding: 20px 0; flex-shrink: 0; }
+.sidebar .brand { color: #fff; font-weight: 700; font-size: 16px; padding: 0 20px 20px; }
+.sidebar .menu { padding: 10px 20px; }
+.sidebar .menu.active { background: #2b3442; color: #fff; border-left: 3px solid #4dabf7; padding-left: 17px; }
+.main { flex: 1; padding: 24px 32px; }
+.page-title { font-size: 20px; font-weight: 700; margin: 0 0 4px; }
+.breadcrumb { color: #868e96; font-size: 13px; margin-bottom: 20px; }
+
+.member { display: flex; gap: 24px; align-items: center; background: #fff; border: 1px solid #e9ecef; border-radius: 8px; padding: 14px 18px; margin-bottom: 16px; }
+.member b { font-size: 15px; }
+.member span { color: #868e96; }
+
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 20px; }
+.stat { background: #fff; border: 1px solid #e9ecef; border-radius: 8px; padding: 14px 18px; }
+.stat .label { color: #868e96; font-size: 12px; }
+.stat .value { font-size: 20px; font-weight: 700; margin-top: 4px; font-variant-numeric: tabular-nums; }
+.stat .sub { font-size: 13px; margin-top: 2px; font-weight: 600; }
+
+.panel { background: #fff; border: 1px solid #e9ecef; border-radius: 8px; margin-bottom: 20px; overflow: hidden; }
+.panel h3 { margin: 0; font-size: 14px; padding: 12px 18px; border-bottom: 1px solid #e9ecef; background: #f8f9fa; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th { background: #f8f9fa; color: #495057; font-weight: 600; font-size: 12px; padding: 9px 18px; text-align: right; border-bottom: 1px solid #e9ecef; }
+td { padding: 10px 18px; text-align: right; border-bottom: 1px solid #f1f3f5; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:hover { background: #f8f9fa; }
+th:first-child, td:first-child { text-align: left; }
+.code { color: #adb5bd; font-size: 12px; margin-left: 6px; }
+.loading { color: #868e96; padding: 40px; }

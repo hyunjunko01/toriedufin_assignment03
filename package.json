@@ -1,0 +1,10 @@
+{
+  "name": "mini-invest-front",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev:app": "npm run dev -w app",
+    "dev:admin": "npm run dev -w admin",
+    "build": "npm run build --workspaces"
+  }
+}
